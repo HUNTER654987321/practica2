@@ -1,0 +1,11 @@
+# entornos virtuales 
+venv/
+.venv/
+env/
+
+# archivos de python y cache
+__pycache__/
+*.pyc
+
+# configuracion de vs code
+.vscode/
